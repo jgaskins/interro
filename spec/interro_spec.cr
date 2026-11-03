@@ -155,6 +155,10 @@ struct UserQuery < Interro::QueryBuilder(User)
     subquery select: "id"
   end
 
+  def with_name_in_any(names : Array(String))
+    where "name = ANY($1)", [names]
+  end
+
   def with_name_in_ten(names : Array(String))
     where "name IN ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10)", names
   end
@@ -866,6 +870,13 @@ describe Interro do
 
         users.size.should eq 1
         users.should contain created_users[0]
+      end
+
+      it "can find records using arrays as args" do
+        users = query.with_name_in_any(created_users.first(3).map(&.name))
+
+        users.size.should eq 3
+        3.times { |i| users.should contain created_users[i] }
       end
 
       it "can delete records using multiple keyword args" do

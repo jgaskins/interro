@@ -68,7 +68,7 @@ module Interro
 
     # Parses a raw SQL fragment, resolving each `$n` placeholder to the value it references: `$1` is `values[0]`, and so on.
     # Raises `ArgumentError` if a placeholder references no value.
-    def self.parse(fragment : String, values : Array(Value) = [] of Value) : self
+    def self.parse(fragment : String, values : Array(Any) = [] of Any) : self
       parts = [] of Part
       cursor = 0
 

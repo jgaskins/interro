@@ -1,20 +1,22 @@
 require "uuid"
 
 module Interro
-  alias Value = Nil |
-                Bool |
-                String |
-                Bytes |
-                Int8 | Int16 | Int32 | Int64 |
-                Float32 | Float64 |
-                Time |
-                Time::Span |
-                UUID |
-                Array(Any)
+  alias Value = Union(
+    Nil,
+    Bool,
+    String,
+    Bytes,
+    Int8, Int16, Int32, Int64,
+    Float32, Float64,
+    Time,
+    Time::Span,
+    UUID,
+    Array(Any),
+  )
 
   record Any, value : Value do
     def self.new(values : Array)
-      new values.map { |value| new(value) }
+      new args(values)
     end
 
     def self.new(any : self)
@@ -30,6 +32,14 @@ module Interro
 
     def inspect(io)
       value.inspect io
+    end
+
+    protected def self.args(args : Array(self))
+      args
+    end
+
+    protected def self.args(args : Array)
+      args.map { |value| new(value) }
     end
   end
 end

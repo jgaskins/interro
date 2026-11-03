@@ -407,12 +407,13 @@ module Interro
     end
 
     # :doc:
-    protected def where(lhs : String, comparator : String, rhs : String, values : Array(Value) = [] of Value) : self
+    protected def where(lhs : String, comparator : String, rhs : String, values : Array = [] of Value) : self
       where "#{lhs} #{comparator} #{rhs}", values
     end
 
     # :doc:
-    protected def where(expression : String, values : Array(Value) = [] of Value) : self
+    protected def where(expression : String, values : Array = [] of Any) : self
+      values = Any.args(values)
       where_clause = Interro::QueryExpression.parse(expression, values)
 
       if current_where_clause = @where_clause
@@ -463,7 +464,8 @@ module Interro
     end
 
     # :doc:
-    protected def order_by(expression, direction, args : Array(Interro::Value) = [] of Value) : self
+    protected def order_by(expression, direction, args : Array = [] of Any) : self
+      args = Any.args(args)
       order_by_clause = OrderBy{QueryExpression.parse(expression, args) => direction.to_s}
 
       if current_order_clause = @order_by_clause
