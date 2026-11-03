@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="generator" content="Crystal Docs 1.18.2">
-<meta name="crystal_docs.project_version" content="0.6.4">
+<meta name="crystal_docs.project_version" content="0.6.5">
 <meta name="crystal_docs.project_name" content="interro">
 
 
@@ -14,7 +14,7 @@
 <script type="text/javascript" src="../js/doc.js"></script>
 
   <meta name="repository-name" content="interro">
-  <title>Interro::QueryExpression - interro 0.6.4</title>
+  <title>Interro::QueryExpression - interro 0.6.5</title>
   <script type="text/javascript">
     CrystalDocs.base_path = "../";
   </script>
@@ -45,7 +45,7 @@
       </h1>
 
       <span class="project-version">
-        0.6.4
+        0.6.5
       </span>
     </div>
   </div>
@@ -373,7 +373,7 @@
   </h2>
   
     
-      <a href="https://github.com/jgaskins/interro/blob/v0.6.4/src/query_expression.cr#L4" target="_blank">
+      <a href="https://github.com/jgaskins/interro/blob/v0.6.5/src/query_expression.cr#L4" target="_blank">
         query_expression.cr
       </a>
     
@@ -406,7 +406,7 @@
       </li>
     
       <li class="entry-summary">
-        <a href="#parse%28fragment%3AString%2Cvalues%3AArray%28Value%29%3D%5B%5DofValue%29%3Aself-class-method" class="signature"><strong>.parse</strong>(fragment : String, values : Array(Value) = <span class="o">[]</span> <span class="k">of</span> <span class="t">Value</span>) : <span class="k">self</span></a>
+        <a href="#parse%28fragment%3AString%2Cvalues%3AArray%28Any%29%3D%5B%5DofAny%29%3Aself-class-method" class="signature"><strong>.parse</strong>(fragment : String, values : Array(Any) = <span class="o">[]</span> <span class="k">of</span> <span class="t">Any</span>) : <span class="k">self</span></a>
         
           <div class="summary"><p>Parses a raw SQL fragment, resolving each <code>$n</code> placeholder to the value it references: <code>$1</code> is <code>values[0]</code>, and so on.</p></div>
         
@@ -539,7 +539,7 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/interro/blob/v0.6.4/src/query_expression.cr#L18" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/interro/blob/v0.6.5/src/query_expression.cr#L18" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -555,17 +555,17 @@
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/interro/blob/v0.6.4/src/query_expression.cr#L12" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/interro/blob/v0.6.5/src/query_expression.cr#L12" target="_blank">View source</a>]
         
       </div>
     </div>
   
-    <div class="entry-detail" id="parse(fragment:String,values:Array(Value)=[]ofValue):self-class-method">
+    <div class="entry-detail" id="parse(fragment:String,values:Array(Any)=[]ofAny):self-class-method">
       <div class="signature">
         
-        def self.<strong>parse</strong>(fragment : String, values : Array(<a href="../Interro/Value.html">Value</a>) = <span class="o">[]</span> <span class="k">of</span> <span class="t">Value</span>) : <span class="k">self</span>
+        def self.<strong>parse</strong>(fragment : String, values : Array(<a href="../Interro/Any.html">Any</a>) = <span class="o">[]</span> <span class="k">of</span> <span class="t">Any</span>) : <span class="k">self</span>
 
-        <a class="method-permalink" href="#parse%28fragment%3AString%2Cvalues%3AArray%28Value%29%3D%5B%5DofValue%29%3Aself-class-method">#</a>
+        <a class="method-permalink" href="#parse%28fragment%3AString%2Cvalues%3AArray%28Any%29%3D%5B%5DofAny%29%3Aself-class-method">#</a>
       </div>
       
         <div class="doc">
@@ -577,7 +577,7 @@ Raises <code>ArgumentError</code> if a placeholder references no value.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/interro/blob/v0.6.4/src/query_expression.cr#L71" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/interro/blob/v0.6.5/src/query_expression.cr#L71" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -609,7 +609,7 @@ Raises <code>ArgumentError</code> if a placeholder references no value.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/interro/blob/v0.6.4/src/query_expression.cr#L26" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/interro/blob/v0.6.5/src/query_expression.cr#L26" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -625,7 +625,7 @@ Raises <code>ArgumentError</code> if a placeholder references no value.</p>
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/interro/blob/v0.6.4/src/query_expression.cr#L30" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/interro/blob/v0.6.5/src/query_expression.cr#L30" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -647,7 +647,7 @@ Placeholder numbers are assigned when the query is rendered in <code><a href="..
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/interro/blob/v0.6.4/src/query_expression.cr#L10" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/interro/blob/v0.6.5/src/query_expression.cr#L10" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -663,7 +663,7 @@ Placeholder numbers are assigned when the query is rendered in <code><a href="..
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/interro/blob/v0.6.4/src/query_expression.cr#L34" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/interro/blob/v0.6.5/src/query_expression.cr#L34" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -685,7 +685,7 @@ Intended for inspecting an expression; one that is about to executed should use 
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/interro/blob/v0.6.4/src/query_expression.cr#L48" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/interro/blob/v0.6.5/src/query_expression.cr#L48" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -701,7 +701,7 @@ Intended for inspecting an expression; one that is about to executed should use 
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/interro/blob/v0.6.4/src/query_expression.cr#L52" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/interro/blob/v0.6.5/src/query_expression.cr#L52" target="_blank">View source</a>]
         
       </div>
     </div>
@@ -722,7 +722,7 @@ Intended for inspecting an expression; one that is about to executed should use 
       <br/>
       <div>
         
-          [<a href="https://github.com/jgaskins/interro/blob/v0.6.4/src/query_expression.cr#L22" target="_blank">View source</a>]
+          [<a href="https://github.com/jgaskins/interro/blob/v0.6.5/src/query_expression.cr#L22" target="_blank">View source</a>]
         
       </div>
     </div>
